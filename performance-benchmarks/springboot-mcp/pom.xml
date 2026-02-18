@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 
   <modelVersion>4.0.0</modelVersion>
 
@@ -59,36 +59,20 @@
     </dependency>
 
 
-
-
-
     <dependency>
       <groupId>org.springframework.ai</groupId>
-      <artifactId>spring-ai-starter-mcp-server-webflux</artifactId>
+      <artifactId>spring-ai-starter-mcp-server-webmvc</artifactId>
     </dependency>
-    
-        <dependency>
+
+    <dependency>
       <groupId>org.apache.camel.springboot</groupId>
       <artifactId>camel-http-starter</artifactId>
     </dependency>
-    
-        <dependency>
+
+    <dependency>
       <groupId>io.swagger.core.v3</groupId>
       <artifactId>swagger-annotations-jakarta</artifactId>
     </dependency>
-    
-    
-     
-
-
-
-
-
-
-
-
-
-
 
 
     <dependency>
@@ -104,14 +88,14 @@
 
 
     <plugins>
-            <!-- OpenApi Generator -->
+      <!-- OpenApi Generator -->
       <plugin>
         <groupId>org.openapitools</groupId>
         <artifactId>openapi-generator-maven-plugin</artifactId>
         <version>${openapi-generator-maven-plugin.version}</version>
         <executions>
-          
-                    <execution>
+
+          <execution>
             <id>generate-mcp-sources-api</id>
             <goals>
               <goal>generate</goal>
@@ -135,16 +119,11 @@
               </configOptions>
             </configuration>
           </execution>
-          
-                                      </executions>
+
+        </executions>
       </plugin>
-       
-
- 
- 
 
 
- 
       <plugin>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>

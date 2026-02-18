@@ -28,7 +28,6 @@ server:
 spring:
   main:
     allow-bean-definition-overriding: true
-    web-application-type=reactive
   application:
     name: myservice
   ai:
@@ -39,8 +38,6 @@ spring:
   autoconfigure:
     exclude: org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
 
-
-   
 # all access to actuator endpoints without security
 management:
   server:
